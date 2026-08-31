@@ -1,0 +1,21 @@
+Customer ID,Gender,Country,Age,Annual Income,Join Date,Purchase Amount,Email
+1001,Male,India,25.0,350000,12/01/2024,1250.5,a@example.com
+1002,female,india ,34.0,520000,2024-02-15,2300.0,b@example.com
+1003, FEMALE ,INDIA,29.0,480000,15-03-2024,1800.75,c@example.com
+1004,M,United States,,650000,2024/04/20,3200.0,d@example.com
+1005,Female,USA,41.0,720000,25/05/2024,4500.0,e@example.com
+1005,Female,USA,41.0,720000,25/05/2024,4500.0,e@example.com
+1007,male,United Kingdom,52.0,810000,2024-06-10,5200.0,f@example.com
+1008,Male ,uk,28.0,450000,07-07-2024,1750.0,g@example.com
+1009,F,India,31.0,390000,2024/08/18,2100.0,h@example.com
+1010,female,India,999.0,600000,09-09-2024,,i@example.com
+1011,MALE,United States,24.0,510000,2024-10-11,1950.0,j@example.com
+1012,m,usa,37.0,550000,12/11/2024,2800.0,k@example.com
+1013,Female,India,45.0,480000,2024-12-05,3500.0,l@example.com
+1014,female,United Kingdom,33.0,700000,15-01-2025,4100.0,m@example.com
+1015,Male,UK,27.0,430000,2025/02/20,1600.0,n@example.com
+1016,Female,India,30.0,500000,22-03-2025,2250.0,o@example.com
+1017,male,INDIA,,620000,2025-04-17,3000.0,p@example.com
+1018,FEMALE,United States,39.0,580000,18/05/2025,2700.0,q@example.com
+1019,Male,USA,22.0,360000,2025-06-25,1400.0,r@example.com
+1020,Female,India,48.0,760000,30-07-2025,4800.0,s@example.com
